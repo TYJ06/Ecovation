@@ -1,0 +1,557 @@
+/* mobile */
+@import url('https://fonts.googleapis.com/css2?family=Concert+One&display=swap');
+
+body{
+    margin: 0px;
+    font-family: "Concert One", sans-serif;
+}
+
+button{
+    margin: 10px;
+    background-color: transparent;
+    border-radius: 5px;
+    padding: 4px 6px;
+}
+
+p{
+    margin: 5px;
+    
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    
+}
+
+
+/* Navigation bar */
+
+
+/* About us Page */
+
+/* Hero Section */
+
+.hero-section{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    height: 35vh;
+    color: black;
+    text-align: center;
+}
+
+
+.hero-container{
+    width: 90%;
+    max-width: 700px;
+    margin: auto;
+    color: white;
+}
+
+
+
+
+
+/* Movement Section */
+.movement img{
+    width: 50px;
+    height: auto;
+}
+
+
+.movement{
+    padding: 50px 20%;
+    text-align: center;
+    color: black;
+}
+
+
+
+/* Our team */
+.our-team{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0px;
+}
+
+
+
+.team-container{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.card{
+    border: 2px solid lightgreen;
+    max-width: 250px;
+    text-align: center;
+    margin: 30px 0px;
+}
+
+.card img{
+    width: 100%;
+    height: auto;
+}
+
+.media-container img{
+    width: 3em;
+}
+
+
+
+
+/* Connect */
+.connect{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.left-upper-git{
+    display: flex;
+    flex-direction: column;
+}
+
+.left-lower-git{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.right-git{
+    display: flex;
+}
+
+.right-git img{
+    width: 100%;
+    height: auto;
+}
+
+
+
+/* Supporting organizations */
+
+.supporting-organization{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin: 50px 0px;
+}
+
+
+
+.organization-logo img{
+    width: 5em;
+    height: auto;
+    margin: 5px 30px;
+}
+
+
+
+/* Footer */
+.footer{
+    background-color: rgb(116, 232, 116);
+    border: 2px solid black;
+    text-align: center;
+
+}
+
+.left-footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0px auto;
+}
+
+.left-footer img{
+    width: 5em;
+    height: auto;
+    
+}
+
+.inner-left, .inner-right{
+    display: flex;
+    flex-direction: column;
+}
+
+.inner-left a{
+    margin: 7px 0px;
+}
+
+.social-media{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-media img{
+    width: 3em;
+    height: auto;
+}
+
+#footer-input{
+    width: 50%;
+
+}
+
+
+
+/* Copyright */
+.copyright{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 25px 0px;
+    justify-content: space-between;
+}
+
+
+.left-copy{
+    display: flex;
+    flex-direction: column;
+}
+.right-copy{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.right-copy a{
+    margin: 7px 0px;
+}
+
+
+
+
+/* Support page */
+
+
+/* Solutions */
+.Solutions{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    margin: 50px auto;
+    text-align: center;
+    
+}
+
+.contact-line{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-line img{
+    width: 3em;
+    height: auto;
+    margin: 20px 20px 20px 0px;
+}
+
+
+.solution-box{
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+}
+
+.solution-card{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin: 40px 0px;
+}
+
+.solution-card img{
+    width: 3em;
+    height: auto;
+    margin: 0px auto;
+}
+
+
+
+/* Form part */
+
+.form-contact{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    margin: 0px auto;
+    text-align: center;
+}
+
+
+.left-form{
+    align-items: flex-start;
+}
+
+.contact-line{
+    margin: 10px 0px;
+}
+
+/* right side */
+
+.right-form input{
+    width: 100%;
+    margin: 10px 0px;
+}
+
+
+.issue-box{
+    display: flex;
+    flex-direction: row;
+}
+
+.issue-column{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.issue-type{
+    display: flex;
+    flex-direction: row;
+    margin: 5px 30px;
+}
+
+.message-box{
+    text-align: left;
+    margin: 20px 0px;
+}
+
+.message-box textarea{
+    width: 100%;
+    height: 7em;
+}
+
+
+
+/* FAQS */
+
+.FAQS{
+        display: flex;
+        flex-direction: column;
+        width: 90%;
+        margin: 20px auto;
+        align-items: center;
+    }
+
+.faq-box{
+    width: 100%;
+    border: 2px solid lightgreen;
+    margin: 10px 0px;
+}
+
+.faq-box:hover{
+    transition: all 0.3s ease;  /* smooth animation */
+    box-shadow: 0 5px 15px rgba(1, 153, 69, 0.2); /* initial shadow */
+    cursor: pointer;
+}
+
+
+/* Desktop */
+@media (min-width: 768px) {
+
+    /* Our team */
+    
+    .team-container{
+        width: 90%;
+        flex-direction: row;
+        justify-content: space-between;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center; 
+        gap: 30px; 
+    }
+
+    
+
+    .card {
+        border: 2px solid lightgreen;
+        max-width: 250px;
+        text-align: center;
+        margin: 15px;
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    .card:hover {
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+        width: 100%;
+        height: auto;
+        margin-bottom: 10px;
+    }
+
+    .media-container img {
+        width: 2.5em; 
+        margin: 0 5px;
+        cursor: pointer;
+        transition: transform 0.2s;
+    }
+
+    .media-container img:hover {
+        transform: scale(1.2);
+    }
+
+
+
+    /* Connect */
+    .connect{
+        display: flex;
+        width: 90%;
+        margin: 0px auto;
+        flex-direction: row;
+    }
+
+    .left-git{
+        flex: 1;
+        flex-direction: column;
+        text-align: left;
+        justify-items: flex-start;
+    }
+    
+    .right-git{
+        flex: 1;
+    }
+
+
+
+    /* Supporting Organizations */
+    .supporting-organization{
+        display: flex;
+        flex-direction: row;
+        width: 90%;
+        margin: 50px auto;
+        
+    }
+
+    .org-text{
+        flex: 1;
+        text-align: left;
+    }
+
+    .spt-logo-container{
+        flex: 1;
+    }
+  
+    
+    
+
+
+
+    
+
+    /* Support Page */
+
+    /* Solutions Section */
+    .solution-box{
+        display: flex;
+        flex-direction: row;
+    }
+
+
+    /* Form */
+
+    .form-contact{
+        display: flex;
+        flex-direction: row;
+
+    }
+
+    .left-form, .right-form{
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+    .left-form{
+        text-align: left;
+        justify-content: center;
+    }
+
+    .form-text{
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        width: 100%;
+    }
+
+    .contact-box{
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+
+
+
+
+    /* FAQS */
+
+    .faq-box{
+        width: 80%;
+
+    }
+
+
+
+
+    /* Footer */
+    .footer{
+        display: flex;
+        flex-direction: row;
+        width: 90%;
+        margin: 50px auto;
+
+    }
+
+
+    .left-footer, .right-footer, .inner-left, .inner-right{
+        flex: 1;
+    }
+
+    .left-footer{
+        display: flex;           
+    flex-direction: column;  
+    align-items: flex-start; 
+    gap: 10px;  padding: 20px
+    }
+
+    .left-footer > p{
+        text-align: left;
+    }
+
+    .explore-box{
+        display: flex;
+        flex-direction: row;
+    }
+    
+
+
+
+    /* Copyright */
+    .copyright{
+        width: 90%;
+        margin: 25px auto;
+        justify-content: space-between;
+    }
+
+    
+    .left-copy, .right-copy{
+        display: flex;
+        flex-direction: row;
+        flex: 1;
+    }
+
+    .right-copy a{
+    margin: 0px 7px;
+}
+}
