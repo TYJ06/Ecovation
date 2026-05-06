@@ -5,7 +5,9 @@ My Contribution
 
 This repository contains only the parts I developed for the project:                                                                                               
 Support Page – Designed and implemented to assist users with inquiries                                                                                             
-About Us Page – Created to present the project’s mission, vision, and background
+About Us Page – Created to present information about our team                                                                                                      
+Admin Sponsor Request - Allows administrators to manage sponsor requests                                                                                           
+Admin Support - Allows administrators to handle inquiries submitted by users                                                                                      
 
 Tech Stack
 - HTML
