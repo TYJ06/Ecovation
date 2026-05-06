@@ -3,8 +3,8 @@ Ecovation is a web-based project that promotes environmental sustainability thro
 
 My Contribution
 
-This repository contains only the parts I developed for the project:
-Support Page – Designed and implemented to assist users with inquiries
+This repository contains only the parts I developed for the project:                                                                                               
+Support Page – Designed and implemented to assist users with inquiries                                                                                             
 About Us Page – Created to present the project’s mission, vision, and background
 
 Tech Stack
