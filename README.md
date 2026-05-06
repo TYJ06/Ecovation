@@ -1,4 +1,4 @@
-Ecovation 🌱🤖
+Ecovation 🌱🤖                                                                                                                                                    
 Ecovation is a web-based project that promotes environmental sustainability through innovation, including concepts like using robotics to reduce waste and protect the environment.
 
 My Contribution
@@ -26,5 +26,5 @@ Future Improvements
 - Improve responsiveness and UI design
 - Integrate with the full project system
 
-Author
+Author                                                                                                                                                             
 GitHub: TYJ06
